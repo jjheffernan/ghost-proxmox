@@ -1,0 +1,59 @@
+{
+  "name": "Ghost",
+  "slug": "ghost",
+  "categories": [0],
+  "date_created": "2026-12-23",
+  "type": "ct",
+  "updateable": true,
+  "privileged": false,
+  "interface_port": 2368,
+  "documentation": "https://docs.ghost.org/",
+  "website": "https://ghost.org/",
+  "repository": "https://github.com/TryGhost/Ghost",
+  "architectures": ["amd64"],
+  "platforms": ["pve"],
+  "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/ghost.webp",
+  "description": "Ghost is a publishing platform for blogs, newsletters, and membership sites. It includes an editor, themes, member signup, and paid subscriptions.",
+  "install_methods": [
+    {
+      "type": "default",
+      "script": "ct/ghost.sh",
+      "config_path": "/var/www/ghost/config.production.json",
+      "resources": {
+        "cpu": 2,
+        "ram": 2048,
+        "hdd": 8,
+        "os": "Debian",
+        "version": "13"
+      }
+    }
+  ],
+  "default_credentials": {
+    "username": null,
+    "password": null
+  },
+  "notes": [
+    {
+      "text": "Create the owner account at /ghost after install.",
+      "type": "info"
+    },
+    {
+      "text": "Ghost rejects IP addresses as the site URL. The default is http://localhost:2368. After DNS or a reverse proxy is in place, run: sudo -u ghost-user -H bash -lc 'cd /var/www/ghost && ghost config url https://your.domain && ghost restart'",
+      "type": "info"
+    },
+    {
+      "text": "MySQL credentials are stored in ~/ghost.creds. To run Ghost-CLI commands, use the ghost-user account.",
+      "type": "info"
+    }
+  ],
+  "app_vars": [
+    {
+      "name": "var_ghost_url",
+      "label": "Site URL",
+      "type": "text",
+      "default": "http://localhost:2368",
+      "required": false,
+      "help": "Public URL Ghost should serve, including http:// or https://. IP addresses are not allowed."
+    }
+  ]
+}
