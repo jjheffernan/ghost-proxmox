@@ -1,6 +1,6 @@
 {
   "name": "Ghost",
-  "slug": "ghost",
+  "slug": "ghost-proxmox",
   "categories": [0],
   "date_created": "2026-12-23",
   "type": "ct",
@@ -17,7 +17,7 @@
   "install_methods": [
     {
       "type": "default",
-      "script": "ct/ghost.sh",
+      "script": "ct/ghost-proxmox.sh",
       "config_path": "/var/www/ghost/config.production.json",
       "resources": {
         "cpu": 2,

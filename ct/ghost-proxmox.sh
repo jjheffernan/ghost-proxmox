@@ -20,6 +20,9 @@ export var_ghost_url="${var_ghost_url:-}"
 
 header_info "$APP"
 variables
+NSAPP="ghost-proxmox"
+var_install="${NSAPP}-install"
+export NSAPP var_install
 color
 catch_errors
 

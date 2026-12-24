@@ -7,7 +7,7 @@ Community-scripts style LXC helper for [Ghost](https://ghost.org/). Upstream rem
 On the Proxmox host as root:
 
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/jjheffernan/ghost-proxmox/main/ct/ghost.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/jjheffernan/ghost-proxmox/main/ct/ghost-proxmox.sh)"
 ```
 
 Default guest: Debian 13, 2 CPU, 2048 MB RAM, 8 GB disk, unprivileged. Open `http://<ct-ip>:2368`, then finish setup at `/ghost`.
@@ -15,7 +15,7 @@ Default guest: Debian 13, 2 CPU, 2048 MB RAM, 8 GB disk, unprivileged. Open `htt
 Optional site URL:
 
 ```bash
-var_ghost_url=https://your.domain bash -c "$(curl -fsSL https://raw.githubusercontent.com/jjheffernan/ghost-proxmox/main/ct/ghost.sh)"
+var_ghost_url=https://your.domain bash -c "$(curl -fsSL https://raw.githubusercontent.com/jjheffernan/ghost-proxmox/main/ct/ghost-proxmox.sh)"
 ```
 
 ## Update
